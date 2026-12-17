@@ -39,8 +39,7 @@
 .gc-hero .pp-hero-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; }
 .gc-hero .pp-hero-copy h1 { font-size: min(3.4rem, 9.6cqi); }
 .gc-hero .pp-hero-logo { height: 60px; width: auto; }
-.gc-shot { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid rgba(255, 255, 255, .16);
-  box-shadow: 0 30px 60px rgba(10, 2, 8, .45); }
+.gc-shot { display: block; width: 112%; max-width: none; height: auto; margin-right: -12%; }
 .gc-hero-chips { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .gc-hero-chips li { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(255, 255, 255, .1);
   border: 1px solid rgba(255, 255, 255, .22); color: #fff; font-weight: 600; font-size: .95rem; }
@@ -49,7 +48,7 @@
 @media (max-width: 900px) {
   .gc-hero .pp-hero-grid { grid-template-columns: minmax(0, 1fr); }
   .gc-hero .pp-hero-copy h1 { font-size: clamp(2rem, 9.6cqi, 2.8rem); }
-  .gc-shot { margin-top: 8px; border-radius: 16px; }
+  .gc-shot { width: 100%; margin: 8px 0 0; }
 }
 
 /* Problema que resuelve: tres tarjetas y la conclusión en banda oscura */
@@ -82,3 +81,15 @@
 .pp-theme-geclub .pp-band .pp-btn-accent:hover, .pp-theme-geclub .pp-band .pp-btn-accent:focus-visible { background: #1d1d1b; color: #fff; }
 .pp-theme-geclub .pp-band .pp-eyebrow-light { color: #fff; opacity: .85; }
 .pp-theme-geclub .pp-band h2 span { display: block; }
+
+/* Notebook con la captura (sin marco extra: el dibujo ya trae su sombra) */
+.gc-figure img.gc-device { border: 0; border-radius: 0; background: none; box-shadow: none; }
+
+/* Menú: «Ingresar» a la plataforma, como botón delineado junto a «Pedí una demo» */
+.standalone.pp-theme-geclub .site-nav .nav-ingresar a { display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #c2386e; box-shadow: inset 0 0 0 2px #c2386e; }
+.standalone.pp-theme-geclub .site-nav .nav-ingresar a:hover { background: #c2386e; color: #fff; }
+.standalone.pp-theme-geclub .site-nav .nav-ingresar .icon { width: 1.05em; height: 1.05em; }
+.standalone.pp-theme-geclub .site-nav .nav-ingresar + .nav-cta a { margin-left: 4px; }
+@media (max-width: 920px) { .standalone.pp-theme-geclub .site-nav .nav-ingresar + .nav-cta { padding-top: 10px; } .standalone.pp-theme-geclub .site-nav .nav-ingresar a { display: flex; justify-content: center; } .standalone.pp-theme-geclub .site-nav .nav-ingresar + .nav-cta a { margin-left: 0; } }
+@media (min-width: 921px) { .standalone.pp-theme-geclub .site-nav a { white-space: nowrap; } }
+@media (max-width: 1180px) and (min-width: 921px) { .standalone.pp-theme-geclub .site-nav a { padding-inline: 8px; letter-spacing: .02em; } .standalone.pp-theme-geclub .site-nav .nav-cta a { padding-inline: 14px; } .standalone.pp-theme-geclub .site-nav .nav-ingresar .icon { display: none; } }

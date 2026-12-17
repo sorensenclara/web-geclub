@@ -13,7 +13,7 @@ o con un servidor local.
 - `assets/css/`: `styles.css` (base visual de GENEOS), `product.css` (componentes de producto), `site.css` (header y footer propios) y `geclub.css` (tema rosa/negro de GECLUB, hero y secciones propias).
 - `assets/js/`: `main.js` (menú móvil), `product.js` (formulario de demo por WhatsApp y preguntas frecuentes) y `site.js` (cierra el menú móvil al elegir una opción).
 - `assets/img/recursos/geclub-logotipo.svg` (logo a color, header) y `assets/img/productos/geclub-logo-blanco.svg` (logo para fondos oscuros): sacados del brochure, en vector.
-- `assets/img/geclub/`: capturas del producto tomadas del brochure (panel de control, web del club, tienda) y portada del brochure.
+- `assets/img/geclub/`: notebook con el panel de control y la página «Nuestros clubes» (hero), notebook con el calendario, web del club y tienda (del brochure) y portada del brochure.
 - `assets/descargas/brochure-geclub.pdf`: el brochure que se descarga desde la página (versión liviana, 1,7 MB).
 - `404.html`, `robots.txt`, `sitemap.xml`.
 - `.github/workflows/pages.yml`: publicación en GitHub Pages (se ejecuta a mano).
@@ -26,6 +26,7 @@ Esta primera versión se armó a partir del sitio de GEMEDICAL, con el mismo HTM
 
 - **Precios:** el brochure no los trae, así que no hay sección de planes. La pregunta «¿Cuánto cuesta?» invita a pedir una propuesta. Si se definen planes, copiar la sección `#planes` de GEMEDICAL.
 - **Prueba gratis:** no se ofrece en la página. Si se decide ofrecerla, cambiar los botones «Pedí una demo».
+- **Dirección de la plataforma:** «Nuestros clubes» e «Ingresar» apuntan por ahora a la instalación local (`http://127.0.0.1:8001/clubes/` y `/ingresar/`). Cuando GECLUB esté en producción, cambiar esa dirección en el `index.html` (menú del header y del footer).
 - **Dominio:** ver «Dominio pendiente».
 
 ## Ver localmente

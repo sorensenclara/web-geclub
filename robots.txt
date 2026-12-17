@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sorensenclara.github.io/web-geclub/sitemap.xml

@@ -1,0 +1,84 @@
+/* =========================================================
+   GECLUB · tema del sitio comercial (sobre product.css y site.css)
+   Paleta de la marca (brochure): rosa #E86F99, negro #1D1D1B, ciruela #7D2F55, rosa suave #FDF0F5.
+   Contrastes: blanco sobre #C2386E 5,1:1; blanco sobre #8E2652 8,2:1; #E86F99 sobre #1D1D1B 5,8:1;
+   texto #B8326A sobre blanco 5,7:1. El rosa #E86F99 se usa solo como detalle o sobre fondo oscuro.
+   ========================================================= */
+.pp-theme-geclub { --hd-link: #1d1d1b; --hd-hover: #c2386e; --hd-line: #e86f99; --hd-btn: #c2386e; --hd-btn-hover: #8e2652; }
+.standalone.pp-theme-geclub .site-footer { --green-bright: #e86f99; }
+.standalone.pp-theme-geclub .brand img { height: 44px; width: auto; }
+
+.pp-theme-geclub {
+  --pp-deep-rgb: 42, 21, 33;
+  --pp-heading: #1d1d1b; --pp-text: #2b2628; --pp-muted: #5f5559; --pp-bg: #fdf9fb; --pp-border: #f1dde6;
+  --pp-accent: #c2386e; --pp-highlight: #e86f99;
+  --pp-soft: #fdf0f5; --pp-soft-2: #fdf0f5; --pp-icon-bg: #fbe3ec; --pp-line: #f0b6cb; --pp-line-2: #f6cfdd; --pp-line-3: #fbe7ef;
+  --pp-btn: #c2386e; --pp-btn-hover: #8e2652; --pp-btn-text: #fff;
+  --pp-btn2: #c2386e; --pp-btn2-text: #fff;
+  --pp-quote-bg: #2a1521; --pp-on-dark-muted: #f3dbe5;
+  --pp-eyebrow-2: #b8326a; --pp-steps-ico: #c2386e;
+  --pp-ico-size: 32px; --pp-steps-ico-size: 32px;
+  --pp-band-bg: linear-gradient(120deg, #7d2f55 0%, #b8326a 55%, #e86f99 100%);
+}
+
+/* Botón principal con el degradé de la marca (ciruela → rosa), como en el brochure */
+.pp-theme-geclub .pp-btn-accent,
+.standalone.pp-theme-geclub .site-nav .nav-cta a {
+  background: linear-gradient(90deg, #8e2652 0%, #c2386e 55%, #d9548a 100%) border-box no-repeat; color: #fff; border-color: transparent;
+  text-shadow: 0 1px 2px rgba(42, 21, 33, .3); }
+.pp-theme-geclub .pp-btn-accent:hover, .pp-theme-geclub .pp-btn-accent:focus-visible,
+.standalone.pp-theme-geclub .site-nav .nav-cta a:hover {
+  background: linear-gradient(rgba(42, 10, 26, .2), rgba(42, 10, 26, .2)) border-box, linear-gradient(90deg, #8e2652 0%, #c2386e 55%, #d9548a 100%) border-box no-repeat; color: #fff; }
+.pp-theme-geclub .pp-eyebrow { color: #b8326a; }
+.pp-theme-geclub .pp-eyebrow-light { color: #f7a8c4; }
+.pp-theme-geclub .pp-dot { color: #e86f99; }
+.pp-theme-geclub .pp-hl { color: #f08fb2; }
+
+/* Hero: negro → ciruela con el brillo rosa de la marca */
+.gc-hero { background: radial-gradient(110% 90% at 88% 15%, rgba(232, 111, 153, .45) 0%, rgba(232, 111, 153, 0) 55%), linear-gradient(135deg, #1d1d1b 0%, #2a1521 50%, #5e2342 100%); }
+.gc-hero .pp-hero-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; }
+.gc-hero .pp-hero-copy h1 { font-size: min(3.4rem, 9.6cqi); }
+.gc-hero .pp-hero-logo { height: 60px; width: auto; }
+.gc-shot { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid rgba(255, 255, 255, .16);
+  box-shadow: 0 30px 60px rgba(10, 2, 8, .45); }
+.gc-hero-chips { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.gc-hero-chips li { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .22); color: #fff; font-weight: 600; font-size: .95rem; }
+.gc-hero-chips .icon { width: 1.05em; height: 1.05em; color: #e86f99; }
+.gc-hero h1 > .gc-h1-kicker { display: block; white-space: normal; width: auto; margin: 0 0 .7rem; font-size: clamp(.78rem, 1.5vw, .95rem); font-weight: 700; line-height: 1.35; letter-spacing: .08em; text-transform: uppercase; color: #f7a8c4; }
+@media (max-width: 900px) {
+  .gc-hero .pp-hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .gc-hero .pp-hero-copy h1 { font-size: clamp(2rem, 9.6cqi, 2.8rem); }
+  .gc-shot { margin-top: 8px; border-radius: 16px; }
+}
+
+/* Problema que resuelve: tres tarjetas y la conclusión en banda oscura */
+.gc-problem .pp-modules-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gc-solution { margin: clamp(28px, 4vw, 44px) auto 0; max-width: 860px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center;
+  padding: 26px 30px; border-radius: 22px; background: #1d1d1b; color: #fff; }
+.gc-solution .icon { width: 52px; height: 52px; color: #e86f99; }
+.gc-solution p { margin: 0; font-size: 1.15rem; line-height: 1.5; color: rgba(255, 255, 255, .9); }
+.gc-solution strong { color: #fff; }
+@media (max-width: 860px) { .gc-problem .pp-modules-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .gc-solution { grid-template-columns: 1fr; padding: 22px; } }
+
+/* Capturas de las secciones de producto */
+.gc-figure { margin: 0; min-width: 0; }
+.gc-figure img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--pp-border); background: #fff;
+  box-shadow: 0 24px 44px rgba(94, 35, 66, .14); }
+.pp-theme-geclub .pp-showcase-checks .icon { color: #c2386e; }
+.pp-theme-geclub .pp-showcase-text strong { color: var(--pp-heading); }
+.gc-checks-detail li { align-items: flex-start; }
+.gc-checks-detail li span { display: block; }
+.gc-checks-detail li small { display: block; color: var(--pp-muted); font-size: .95rem; font-weight: 400; }
+
+/* Módulos: ocho en cuatro columnas */
+.pp-theme-geclub .pp-modules-4 .pp-module h3 { font-size: 1.12rem; }
+@media (max-width: 1080px) { .pp-theme-geclub .pp-modules-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .pp-theme-geclub .pp-modules-4 { grid-template-columns: minmax(0, 1fr); } }
+
+/* Banda de cierre: el botón claro se lee sobre el degradé */
+.pp-theme-geclub .pp-band .pp-btn-accent { background: #fff; color: #8e2652; text-shadow: none; }
+.pp-theme-geclub .pp-band .pp-btn-accent:hover, .pp-theme-geclub .pp-band .pp-btn-accent:focus-visible { background: #1d1d1b; color: #fff; }
+.pp-theme-geclub .pp-band .pp-eyebrow-light { color: #fff; opacity: .85; }
+.pp-theme-geclub .pp-band h2 span { display: block; }

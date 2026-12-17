@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema de gestión para clubes: socios, cuotas y actividades | GECLUB</title>
+  <meta name="description" content="Software de gestión para clubes: socios, cuotas y cobranzas, actividades, espacios y una página web propia para tu institución. Todo tu club en un solo lugar.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://sorensenclara.github.io/web-geclub/">
+  <meta name="author" content="GENEOS Cooperativa de Software">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="GECLUB">
+  <meta property="og:url" content="https://sorensenclara.github.io/web-geclub/">
+  <meta property="og:image:alt" content="GECLUB: plataforma de gestión de clubes en notebook y celular">
+  <meta property="og:title" content="Sistema de gestión para clubes: socios, cuotas y actividades | GECLUB">
+  <meta property="og:description" content="Software de gestión para clubes: socios, cuotas y cobranzas, actividades, espacios y una página web propia para tu institución. Todo tu club en un solo lugar.">
+  <meta property="og:image" content="https://sorensenclara.github.io/web-geclub/assets/img/og/geclub.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sistema de gestión para clubes: socios, cuotas y actividades | GECLUB">
+  <meta name="twitter:description" content="Software de gestión para clubes: socios, cuotas y cobranzas, actividades, espacios y una página web propia para tu institución. Todo tu club en un solo lugar.">
+  <meta name="twitter:image" content="https://sorensenclara.github.io/web-geclub/assets/img/og/geclub.jpg">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="assets/icons/favicon/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,300;0,400;0,600;0,700;1,400&amp;display=swap"></noscript>
+  <link rel="preload" as="image" type="image/webp" href="assets/img/geclub/geclub-hero.webp" media="(min-width: 901px)" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/product.css">
+  <link rel="stylesheet" href="assets/css/geclub.css">
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://geneos.coop.ar/#organizacion",
+   "name": "GENEOS",
+   "legalName": "Cooperativa de Trabajo GENEOS Ltda.",
+   "url": "https://geneos.coop.ar/",
+   "email": "info@geneos.com.ar",
+   "telephone": "+54 9 249 452-1418",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Alem 1015",
+    "addressLocality": "Tandil",
+    "addressRegion": "Buenos Aires",
+    "postalCode": "B7000",
+    "addressCountry": "AR"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://sorensenclara.github.io/web-geclub/#pagina",
+   "url": "https://sorensenclara.github.io/web-geclub/",
+   "name": "Sistema de gestión para clubes: socios, cuotas y actividades | GECLUB",
+   "description": "Software de gestión para clubes: socios, cuotas y cobranzas, actividades, espacios y una página web propia para tu institución. Todo tu club en un solo lugar.",
+   "inLanguage": "es-AR",
+   "publisher": {
+    "@id": "https://geneos.coop.ar/#organizacion"
+   },
+   "primaryImageOfPage": "https://sorensenclara.github.io/web-geclub/assets/img/og/geclub.jpg"
+  }
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Tengo que instalar algo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. GECLUB es una plataforma online: la comisión directiva y el equipo administrativo entran desde el navegador de cualquier computadora, tablet o celular, desde el club o desde su casa."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué puedo gestionar con GECLUB?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Socios, cuotas y tesorería, disciplinas y actividades, espacios y alquileres, calendario y tareas, comunicación con los socios, reportes, y la página web del club con su tienda y biblioteca."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Sirve para controlar las cuotas y las deudas?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Emitís las cuotas, registrás los cobros y ves en todo momento quién está al día y quién debe, con vencimientos, recibos y el movimiento de las cajas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Puedo organizar varias disciplinas y actividades?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Cargás cada disciplina con sus categorías, profes, horarios y cupos, y llevás las inscripciones y las asistencias de cada clase o taller."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿El club tiene su propia página web?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Cada institución tiene su propia página web, con su escudo, sus colores e imágenes, donde muestra sus actividades, horarios, novedades y datos de contacto."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Los socios pueden hacer trámites online?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Desde la web del club pueden ver actividades y horarios, entrar a la tienda, reservar libros de la biblioteca y enviar la solicitud para asociarse."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Si se me rompe la computadora pierdo la información?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Los datos se guardan en el servidor, no en tu computadora: podés seguir trabajando desde cualquier otro dispositivo con Internet."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuánto cuesta?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Depende del tamaño del club y de los módulos que necesites. Escribinos y te armamos una propuesta a medida, con una demo de la plataforma."
+   }
+  }
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "GECLUB",
+ "alternateName": "GECLUB Plataforma de gestión de clubes",
+ "url": "https://sorensenclara.github.io/web-geclub/",
+ "image": "https://sorensenclara.github.io/web-geclub/assets/img/og/geclub.jpg",
+ "applicationCategory": "BusinessApplication",
+ "applicationSubCategory": "Software de gestión para clubes",
+ "keywords": "sistema de gestión para clubes, software para clubes, gestión de socios, cuotas sociales, tesorería de clubes, actividades deportivas, disciplinas, página web para clubes, clubes de barrio, instituciones deportivas",
+ "inLanguage": "es-AR",
+ "areaServed": "AR",
+ "operatingSystem": "Web",
+ "description": "Software de gestión para clubes: socios, cuotas y cobranzas, actividades, espacios y una página web propia para tu institución. Todo tu club en un solo lugar.",
+ "publisher": {
+  "@id": "https://geneos.coop.ar/#organizacion"
+ },
+ "featureList": [
+  "Gestión de socios: altas, bajas, categorías y estado de cuenta",
+  "Cuotas, cobranzas, deudas, recibos y cajas",
+  "Disciplinas, categorías, profes, horarios, inscripciones y asistencias",
+  "Espacios y alquileres",
+  "Calendario y tareas",
+  "Comunicación con los socios",
+  "Reportes e indicadores",
+  "Página web propia del club",
+  "Tienda online y biblioteca",
+  "Solicitudes para asociarse"
+ ]
+}</script>
+</head>
+<body class="standalone pp-theme-geclub page-geclub page-product">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-current="page"><img src="assets/img/recursos/geclub-logotipo.svg" alt="GECLUB" width="183" height="44"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav class="site-nav" id="menu" aria-label="Navegación principal">
+        <ul>
+<li><a href="#que-es">Qué es</a></li><li><a href="#modulos">Módulos</a></li><li><a href="#web-del-club">Web del club</a></li><li><a href="#faq">Preguntas</a></li>          <li class="nav-cta"><a href="#demo">Pedí una demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+<div class="pp pp-theme-geclub">
+
+<section class="pp-hero pp-wave gc-hero" style="--pp-wave-next: #fdf0f5;">
+  <div class="pp-container pp-hero-grid">
+    <div class="pp-hero-copy">
+      <img class="pp-hero-logo" src="assets/img/productos/geclub-logo-blanco.svg" alt="GECLUB, plataforma de gestión de clubes" width="250" height="60">
+      <h1><span class="gc-h1-kicker">Sistema de gestión para clubes</span> <span>Todo tu club</span> <span class="pp-hl">en un solo lugar.</span></h1>
+      <p class="pp-hero-lead">GECLUB es la <strong>plataforma online</strong> para gestionar <strong>socios</strong>, <strong>cuotas</strong>, <strong>actividades</strong> y la administración de tu club, junto con su propia página web.</p>
+      <div class="pp-hero-actions"><a class="pp-btn pp-btn-accent" href="#demo">Pedí una demo <svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+</svg></a><a class="pp-btn pp-btn-outline-light" href="#modulos">Ver módulos <svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+</svg></a></div>
+      <ul class="gc-hero-chips">
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1zm-7.978-1L7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002-.014.002zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.936 9.28a6 6 0 0 0-1.23-.247A7 7 0 0 0 5 9c-4 0-5 3-5 4q0 1 1 1h4.216A2.24 2.24 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816M4.92 10A5.5 5.5 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/>
+</svg>Socios</li><li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8m5-4a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/>
+  <path d="M9.438 11.944c.047.596.518 1.06 1.363 1.116v.44h.375v-.443c.875-.061 1.386-.529 1.386-1.207 0-.618-.39-.936-1.09-1.1l-.296-.07v-1.2c.376.043.614.248.671.532h.658c-.047-.575-.54-1.024-1.329-1.073V8.5h-.375v.45c-.747.073-1.255.522-1.255 1.158 0 .562.378.92 1.007 1.066l.248.061v1.272c-.384-.058-.639-.27-.696-.563h-.668zm1.36-1.354c-.369-.085-.569-.26-.569-.522 0-.294.216-.514.572-.578v1.1zm.432.746c.449.104.655.272.655.569 0 .339-.257.571-.709.614v-1.195z"/>
+  <path d="M1 0a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4.083q.088-.517.258-1H3a2 2 0 0 0-2-2V3a2 2 0 0 0 2-2h10a2 2 0 0 0 2 2v3.528c.38.34.717.728 1 1.154V1a1 1 0 0 0-1-1z"/>
+  <path d="M9.998 5.083 10 5a2 2 0 1 0-3.132 1.65 6 6 0 0 1 3.13-1.567"/>
+</svg>Cuotas y tesorería</li><li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/>
+  <path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+</svg>Actividades</li><li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13.5 3a.5.5 0 0 1 .5.5V11H2V3.5a.5.5 0 0 1 .5-.5zm-11-1A1.5 1.5 0 0 0 1 3.5V12h14V3.5A1.5 1.5 0 0 0 13.5 2zM0 12.5h16a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5"/>
+</svg>Web del club</li>
+      </ul>
+    </div>
+    <div class="pp-hero-media">
+      <picture>
+        <source media="(max-width: 900px)" srcset="assets/img/geclub/geclub-hero-800.webp">
+        <img class="gc-shot" src="assets/img/geclub/geclub-hero.webp" alt="Panel de control de GECLUB en una notebook y la web del club en el celular" width="1358" height="742" fetchpriority="high">
+      </picture>
+    </div>
+  </div>
+</section>
+
+<section class="pp-section pp-soft gc-problem" id="problema">
+  <div class="pp-container">
+    <header class="pp-head">
+      <p class="pp-eyebrow">El problema que resolvemos</p>
+      <h2>Menos planillas dispersas, más tiempo para el club<span class="pp-dot">.</span></h2>
+      <p>La gestión de un club puede volverse compleja y demandar mucho tiempo, sobre todo cuando se hace con planillas o registros manuales.</p>
+    </header>
+    <ul class="pp-modules-grid">
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13 0H6a2 2 0 0 0-2 2 2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2 2 2 0 0 0 2-2V2a2 2 0 0 0-2-2m0 13V4a2 2 0 0 0-2-2H5a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1M3 4a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/>
+</svg></span>
+          <h3>Información dispersa</h3>
+          <p>Datos de socios, cuotas, actividades y espacios repartidos en distintos registros.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8m5-4a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/>
+  <path d="M9.438 11.944c.047.596.518 1.06 1.363 1.116v.44h.375v-.443c.875-.061 1.386-.529 1.386-1.207 0-.618-.39-.936-1.09-1.1l-.296-.07v-1.2c.376.043.614.248.671.532h.658c-.047-.575-.54-1.024-1.329-1.073V8.5h-.375v.45c-.747.073-1.255.522-1.255 1.158 0 .562.378.92 1.007 1.066l.248.061v1.272c-.384-.058-.639-.27-.696-.563h-.668zm1.36-1.354c-.369-.085-.569-.26-.569-.522 0-.294.216-.514.572-.578v1.1zm.432.746c.449.104.655.272.655.569 0 .339-.257.571-.709.614v-1.195z"/>
+  <path d="M1 0a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4.083q.088-.517.258-1H3a2 2 0 0 0-2-2V3a2 2 0 0 0 2-2h10a2 2 0 0 0 2 2v3.528c.38.34.717.728 1 1.154V1a1 1 0 0 0-1-1z"/>
+  <path d="M9.998 5.083 10 5a2 2 0 1 0-3.132 1.65 6 6 0 0 1 3.13-1.567"/>
+</svg></span>
+          <h3>Seguimiento de cuotas</h3>
+          <p>Control de pagos, deudas y vencimientos que requiere mucho trabajo.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z"/>
+  <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z"/>
+  <path d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5"/>
+</svg></span>
+          <h3>Tiempo en tareas manuales</h3>
+          <p>Inscripciones, asistencias, reportes y comunicación que consumen horas de gestión.</p>
+        </div>
+      </li>
+    </ul>
+    <div class="gc-solution">
+      <svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
+  <path d="m10.97 4.97-.02.022-3.473 4.425-2.093-2.094a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-1.071-1.05"/>
+</svg>
+      <p>Con <strong>GECLUB</strong> centralizás toda la gestión en <strong>un solo lugar</strong>: organizás tu club, ahorrás tiempo y ganás control en el día a día.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pp-section pp-white" id="que-es">
+  <div class="pp-container pp-showcase-grid">
+    <div class="pp-showcase-copy">
+      <p class="pp-eyebrow">¿Qué es GECLUB?</p>
+      <h2>Un club conectado, una gestión más simple</h2>
+      <p class="pp-showcase-text">GECLUB es una <strong>plataforma online</strong> desarrollada por GENEOS que reúne en un mismo sistema la administración de <strong>socios, cuotas, disciplinas, actividades y servicios</strong> de tu institución.</p>
+      <ul class="pp-showcase-checks gc-checks-detail">
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg><span>Gestión administrativa<small>Socios, cuotas, pagos y tesorería.</small></span></li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg><span>Actividades y disciplinas<small>Categorías, profes, horarios, inscripciones y asistencias.</small></span></li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg><span>Espacio digital para socios<small>Información institucional, actividades y servicios accesibles desde la web.</small></span></li>
+      </ul>
+    </div>
+    <figure class="gc-figure">
+      <img src="assets/img/geclub/geclub-panel.webp" alt="Panel de control de GECLUB: socios activos, cobranza del mes, deuda pendiente y saldo en cajas" width="980" height="578" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<section class="pp-section pp-soft" id="modulos">
+  <div class="pp-container">
+    <header class="pp-head">
+      <p class="pp-eyebrow">Módulos</p>
+      <h2>Todo lo que podés gestionar con GECLUB</h2>
+      <p>GECLUB te da las herramientas para administrar tu club de forma <strong>simple, integrada y desde cualquier lugar</strong>.</p>
+    </header>
+    <ul class="pp-modules-grid pp-modules-4">
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1zm-7.978-1L7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002-.014.002zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.936 9.28a6 6 0 0 0-1.23-.247A7 7 0 0 0 5 9c-4 0-5 3-5 4q0 1 1 1h4.216A2.24 2.24 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816M4.92 10A5.5 5.5 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/>
+</svg></span>
+          <h3>Socios</h3>
+          <p>Registrá altas y bajas, y consultá las fichas de socios, con su categoría y estado de cuenta.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M8 0C3.584 0 0 3.584 0 8s3.584 8 8 8c4.408 0 8-3.584 8-8s-3.592-8-8-8m5.284 3.688a6.8 6.8 0 0 1 1.545 4.251c-.226-.043-2.482-.503-4.755-.217-.052-.112-.096-.234-.148-.355-.139-.33-.295-.668-.451-.99 2.516-1.023 3.662-2.498 3.81-2.69zM8 1.18c1.735 0 3.323.65 4.53 1.718-.122.174-1.155 1.553-3.584 2.464-1.12-2.056-2.36-3.74-2.551-4A7 7 0 0 1 8 1.18m-2.907.642A43 43 0 0 1 7.627 5.77c-3.193.85-6.013.833-6.317.833a6.87 6.87 0 0 1 3.783-4.78zM1.163 8.01V7.8c.295.01 3.61.053 7.02-.971.199.381.381.772.555 1.162l-.27.078c-3.522 1.137-5.396 4.243-5.553 4.504a6.82 6.82 0 0 1-1.752-4.564zM8 14.837a6.8 6.8 0 0 1-4.19-1.44c.12-.252 1.509-2.924 5.361-4.269.018-.009.026-.009.044-.017a28.3 28.3 0 0 1 1.457 5.18A6.7 6.7 0 0 1 8 14.837m3.81-1.171c-.07-.417-.435-2.412-1.328-4.868 2.143-.338 4.017.217 4.251.295a6.77 6.77 0 0 1-2.924 4.573z"/>
+</svg></span>
+          <h3>Actividades</h3>
+          <p>Organizá disciplinas, clases, profes, cupos y asistencias.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M11 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8m5-4a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/>
+  <path d="M9.438 11.944c.047.596.518 1.06 1.363 1.116v.44h.375v-.443c.875-.061 1.386-.529 1.386-1.207 0-.618-.39-.936-1.09-1.1l-.296-.07v-1.2c.376.043.614.248.671.532h.658c-.047-.575-.54-1.024-1.329-1.073V8.5h-.375v.45c-.747.073-1.255.522-1.255 1.158 0 .562.378.92 1.007 1.066l.248.061v1.272c-.384-.058-.639-.27-.696-.563h-.668zm1.36-1.354c-.369-.085-.569-.26-.569-.522 0-.294.216-.514.572-.578v1.1zm.432.746c.449.104.655.272.655.569 0 .339-.257.571-.709.614v-1.195z"/>
+  <path d="M1 0a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4.083q.088-.517.258-1H3a2 2 0 0 0-2-2V3a2 2 0 0 0 2-2h10a2 2 0 0 0 2 2v3.528c.38.34.717.728 1 1.154V1a1 1 0 0 0-1-1z"/>
+  <path d="M9.998 5.083 10 5a2 2 0 1 0-3.132 1.65 6 6 0 0 1 3.13-1.567"/>
+</svg></span>
+          <h3>Cuotas y tesorería</h3>
+          <p>Emití cuotas y controlá cobros, deudas, vencimientos, recibos y cajas.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/>
+  <path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+</svg></span>
+          <h3>Calendario y tareas</h3>
+          <p>Consultá la agenda y hacé seguimiento de los pendientes.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0m4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+  <path d="m2.165 15.803.02-.004c1.83-.363 2.948-.842 3.468-1.105A9 9 0 0 0 8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6a10.4 10.4 0 0 1-.524 2.318l-.003.011a11 11 0 0 1-.244.637c-.079.186.074.394.273.362a22 22 0 0 0 .693-.125m.8-3.108a1 1 0 0 0-.287-.801C1.618 10.83 1 9.468 1 8c0-3.192 3.004-6 7-6s7 2.808 7 6-3.004 6-7 6a8 8 0 0 1-2.088-.272 1 1 0 0 0-.711.074c-.387.196-1.24.57-2.634.893a11 11 0 0 0 .398-2"/>
+</svg></span>
+          <h3>Comunicación</h3>
+          <p>Centralizá las comunicaciones del club: novedades, avisos y recordatorios.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492M5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0"/>
+  <path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115z"/>
+</svg></span>
+          <h3>Gestión del club</h3>
+          <p>Configurá los datos y la identidad de tu institución.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13.5 3a.5.5 0 0 1 .5.5V11H2V3.5a.5.5 0 0 1 .5-.5zm-11-1A1.5 1.5 0 0 0 1 3.5V12h14V3.5A1.5 1.5 0 0 0 13.5 2zM0 12.5h16a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5"/>
+</svg></span>
+          <h3>Sitio web del club</h3>
+          <p>Mostrá actividades, eventos y datos de contacto.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg></span>
+          <h3>Tienda y biblioteca</h3>
+          <p>Ofrecé productos del club y habilitá reservas de libros.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="pp-section pp-white" id="beneficios">
+  <div class="pp-container">
+    <header class="pp-head">
+      <p class="pp-eyebrow">Beneficios</p>
+      <h2>Más control en la organización, más cercanía con tus socios</h2>
+    </header>
+    <ul class="pp-modules-grid">
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.5 16a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7m1.679-4.493-1.335 2.226a.75.75 0 0 1-1.174.144l-.774-.773a.5.5 0 0 1 .708-.708l.547.548 1.17-1.951a.5.5 0 1 1 .858.514M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0M8 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/>
+  <path d="M8.256 14a4.5 4.5 0 0 1-.229-1.004H3c.001-.246.154-.986.832-1.664C4.484 10.68 5.711 10 8 10q.39 0 .74.025c.226-.341.496-.65.804-.918Q8.844 9.002 8 9c-5 0-6 3-6 4s1 1 1 1z"/>
+</svg></span>
+          <h3>Gestión de socios</h3>
+          <p>Registro, datos, categorías y estado de cuentas, siempre al día.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v1h14V4a1 1 0 0 0-1-1zm13 4H1v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1z"/>
+  <path d="M2 10a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+</svg></span>
+          <h3>Cuotas y cobranzas</h3>
+          <p>Control de pagos, deudas, vencimientos y recibos.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M5 11.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5M3.854 2.146a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708L2 3.293l1.146-1.147a.5.5 0 0 1 .708 0m0 4a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708L2 7.293l1.146-1.147a.5.5 0 0 1 .708 0m0 4a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0"/>
+</svg></span>
+          <h3>Actividades y talleres</h3>
+          <p>Inscripciones, asistencias y cupos por actividad.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/>
+  <path d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3z"/>
+</svg></span>
+          <h3>Espacios y alquiler</h3>
+          <p>Reserva y gestión de espacios e infraestructura del club.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M11 2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12h.5a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1H1v-3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3h1V7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7h1zm1 12h2V2h-2zm-3 0V7H7v7zm-5 0v-3H2v3z"/>
+</svg></span>
+          <h3>Reportes e indicadores</h3>
+          <p>Información clara para tomar mejores decisiones.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13 2.5a1.5 1.5 0 0 1 3 0v11a1.5 1.5 0 0 1-3 0v-.214c-2.162-1.241-4.49-1.843-6.912-2.083l.405 2.712A1 1 0 0 1 5.51 15.1h-.548a1 1 0 0 1-.916-.599l-1.85-3.49-.202-.003A2.014 2.014 0 0 1 0 9V7a2.02 2.02 0 0 1 1.992-2.013 75 75 0 0 0 2.483-.075c3.043-.154 6.148-.849 8.525-2.199zm1 0v11a.5.5 0 0 0 1 0v-11a.5.5 0 0 0-1 0m-1 1.35c-2.344 1.205-5.209 1.842-8 2.033v4.233q.27.015.537.036c2.568.189 5.093.744 7.463 1.993zm-9 6.215v-4.13a95 95 0 0 1-1.992.052A1.02 1.02 0 0 0 1 7v2c0 .55.448 1.002 1.006 1.009A61 61 0 0 1 4 10.065m-.657.975 1.609 3.037.01.024h.548l-.002-.014-.443-2.966a68 68 0 0 0-1.722-.082z"/>
+</svg></span>
+          <h3>Comunicación con socios</h3>
+          <p>Novedades, avisos y recordatorios desde la plataforma.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="pp-section pp-soft" id="web-del-club">
+  <div class="pp-container pp-showcase-grid is-reverse">
+    <div class="pp-showcase-copy">
+      <p class="pp-eyebrow">Presencia digital</p>
+      <h2>Tu club tiene su lugar también en internet</h2>
+      <p class="pp-showcase-text">Con GECLUB, cada institución cuenta con <strong>su propia página web</strong>, donde puede mostrar sus actividades, compartir novedades y acercar sus servicios a los socios y a toda la comunidad.</p>
+      <ul class="pp-showcase-checks gc-checks-detail">
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg><span>Identidad propia<small>Escudo, colores, imágenes e información institucional.</small></span></li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg><span>Actividades y horarios<small>Disciplinas, categorías y horarios del club.</small></span></li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg><span>Más servicios online<small>Tienda, biblioteca y solicitudes para asociarse.</small></span></li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg><span>Contacto directo<small>Ubicación, teléfono y correo para comunicarse fácilmente.</small></span></li>
+      </ul>
+    </div>
+    <figure class="gc-figure">
+      <img src="assets/img/geclub/geclub-web.webp" alt="Página web de un club hecha con GECLUB, en notebook y celular" width="976" height="427" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<section class="pp-section pp-white" id="tienda">
+  <div class="pp-container pp-showcase-grid">
+    <div class="pp-showcase-copy">
+      <p class="pp-eyebrow">Tienda y biblioteca</p>
+      <h2>Más servicios para tus socios, desde la web del club</h2>
+      <p class="pp-showcase-text">Publicá la <strong>indumentaria y los productos oficiales</strong> del club, ofrecé bonos contribución y habilitá la <strong>reserva de libros</strong> de la biblioteca. Los socios lo ven todo en la página del club.</p>
+      <ul class="pp-showcase-checks">
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg>Productos con foto y precio, por rubro y disciplina</li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg>Retiro en la sede</li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg>Reservas de libros de la biblioteca</li>
+        <li><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+</svg>Solicitud para asociarse online</li>
+      </ul>
+    </div>
+    <figure class="gc-figure">
+      <img src="assets/img/geclub/geclub-tienda.webp" alt="Tienda online de un club en GECLUB: buzo de entrenamiento, camiseta oficial, gorra, bolso deportivo y bono contribución" width="876" height="449" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<section class="pp-band">
+  <div class="pp-container">
+    <p class="pp-eyebrow pp-eyebrow-light">Tu club más ordenado</p>
+    <h2><span>Menos planillas.</span> <span>Más tiempo para el club.</span></h2>
+    <p>Socios, cuotas, actividades y la web de tu institución, en una sola plataforma.</p>
+    <div class="pp-cta-actions"><a class="pp-btn pp-btn-accent" href="#demo">Pedí una demo <svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+</svg></a><a class="pp-btn-ghost-light" href="https://wa.me/5492494521418?text=Hola%2C%20quiero%20conocer%20GECLUB" target="_blank" rel="noopener noreferrer">Consultanos por WhatsApp <svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+</svg><span class="sr-only"> (se abre en una pestaña nueva)</span></a></div>
+  </div>
+</section>
+
+<section class="pp-section pp-white" id="para-quien">
+  <div class="pp-container">
+    <header class="pp-head">
+      <p class="pp-eyebrow">Para quién es</p>
+      <h2>¿Para quién es GECLUB?</h2>
+      <p>Para clubes e instituciones con socios que hoy llevan las cuotas, las inscripciones y las asistencias en planillas o cuadernos, y quieren ordenar la gestión y estar más cerca de su comunidad.</p>
+    </header>
+    <ul class="pp-modules-grid">
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M2.5.5A.5.5 0 0 1 3 0h10a.5.5 0 0 1 .5.5q0 .807-.034 1.536a3 3 0 1 1-1.133 5.89c-.79 1.865-1.878 2.777-2.833 3.011v2.173l1.425.356c.194.048.377.135.537.255L13.3 15.1a.5.5 0 0 1-.3.9H3a.5.5 0 0 1-.3-.9l1.838-1.379c.16-.12.343-.207.537-.255L6.5 13.11v-2.173c-.955-.234-2.043-1.146-2.833-3.012a3 3 0 1 1-1.132-5.89A33 33 0 0 1 2.5.5m.099 2.54a2 2 0 0 0 .72 3.935c-.333-1.05-.588-2.346-.72-3.935m10.083 3.935a2 2 0 0 0 .72-3.935c-.133 1.59-.388 2.885-.72 3.935M3.504 1q.01.775.056 1.469c.13 2.028.457 3.546.87 4.667C5.294 9.48 6.484 10 7 10a.5.5 0 0 1 .5.5v2.61a1 1 0 0 1-.757.97l-1.426.356a.5.5 0 0 0-.179.085L4.5 15h7l-.638-.479a.5.5 0 0 0-.18-.085l-1.425-.356a1 1 0 0 1-.757-.97V10.5A.5.5 0 0 1 9 10c.516 0 1.706-.52 2.57-2.864.413-1.12.74-2.64.87-4.667q.045-.694.056-1.469z"/>
+</svg></span>
+          <h3>Clubes deportivos</h3>
+          <p>Varias disciplinas, categorías y profes, con cuotas sociales y deportivas.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #1d1d1b">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"/>
+</svg></span>
+          <h3>Clubes sociales y de barrio</h3>
+          <p>Instituciones con socios, talleres, espacios para alquilar y una comunidad que acompañar.</p>
+        </div>
+      </li>
+      <li>
+        <div class="pp-module" style="--pp-ico: #c2386e">
+          <span class="pp-module-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1zm-7.978-1L7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002-.014.002zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.936 9.28a6 6 0 0 0-1.23-.247A7 7 0 0 0 5 9c-4 0-5 3-5 4q0 1 1 1h4.216A2.24 2.24 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816M4.92 10A5.5 5.5 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/>
+</svg></span>
+          <h3>Asociaciones e instituciones</h3>
+          <p>Organizaciones que administran socios, cuotas, actividades y servicios.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="pp-section pp-about" id="nosotros" style=" --pp-about-color: #fff;">
+  <div class="pp-container pp-about-grid">
+    <div class="pp-about-head">
+      <p class="pp-eyebrow">Sobre GECLUB</p>
+      <h2>GECLUB es un desarrollo propio de GENEOS.</h2>
+    </div>
+    <div class="pp-about-copy">
+      <p>Somos una cooperativa de software de Tandil formada por <strong>profesionales de Tecnología, Económicas, Comunicación y Diseño.</strong></p><p>Hace más de 10 años desarrollamos <strong>soluciones informáticas con software libre</strong>, acompañando cada proyecto desde el análisis hasta su implementación.</p>
+      <ul class="pp-about-stats pp-about-stats-3">
+        <li><span class="pp-about-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"/>
+  <path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+</svg></span><h3>10+ años</h3><p>desarrollando software</p></li>
+        <li><span class="pp-about-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1zm-7.978-1L7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002-.014.002zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.936 9.28a6 6 0 0 0-1.23-.247A7 7 0 0 0 5 9c-4 0-5 3-5 4q0 1 1 1h4.216A2.24 2.24 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816M4.92 10A5.5 5.5 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/>
+</svg></span><h3>Equipo multidisciplinario</h3><p>tecnología + gestión + diseño</p></li>
+        <li><span class="pp-about-ico"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/>
+</svg></span><h3>Software libre</h3><p>soluciones que pueden evolucionar</p></li>
+      </ul>
+      <p class="pp-about-close">GECLUB nace de esa experiencia: un <strong>software para clubes</strong>, pensado para que la comisión y el equipo administrativo trabajen más ordenados y los socios tengan todo a mano.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pp-section pp-faq-section" id="faq">
+  <div class="pp-container pp-faq">
+    <div class="pp-faq-head">
+      <p class="pp-eyebrow pp-eyebrow-2">Preguntas frecuentes</p>
+      <h2>Lo que más nos preguntan<span class="pp-dot">.</span></h2>
+      <p>Respondemos las dudas más comunes sobre GECLUB, la plataforma de gestión de clubes.</p>
+    </div>
+    <div class="pp-faq-list">
+      <details name="faq">
+        <summary>¿Tengo que instalar algo?</summary>
+        <div class="pp-faq-answer"><p>No. GECLUB es una <strong>plataforma online</strong>: la comisión directiva y el equipo administrativo entran desde el navegador de cualquier computadora, tablet o celular, desde el club o desde su casa.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Qué puedo gestionar con GECLUB?</summary>
+        <div class="pp-faq-answer"><p>Socios, cuotas y tesorería, disciplinas y actividades, espacios y alquileres, calendario y tareas, comunicación con los socios, reportes, y la página web del club con su tienda y biblioteca.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Sirve para controlar las cuotas y las deudas?</summary>
+        <div class="pp-faq-answer"><p>Sí. Emitís las cuotas, registrás los cobros y ves en todo momento <strong>quién está al día y quién debe</strong>, con vencimientos, recibos y el movimiento de las cajas.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Puedo organizar varias disciplinas y actividades?</summary>
+        <div class="pp-faq-answer"><p>Sí. Cargás cada disciplina con sus categorías, profes, horarios y cupos, y llevás las inscripciones y las asistencias de cada clase o taller.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿El club tiene su propia página web?</summary>
+        <div class="pp-faq-answer"><p>Sí. Cada institución tiene <strong>su propia página web</strong>, con su escudo, sus colores e imágenes, donde muestra sus actividades, horarios, novedades y datos de contacto.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Los socios pueden hacer trámites online?</summary>
+        <div class="pp-faq-answer"><p>Sí. Desde la web del club pueden ver actividades y horarios, entrar a la tienda, reservar libros de la biblioteca y enviar la solicitud para asociarse.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Si se me rompe la computadora pierdo la información?</summary>
+        <div class="pp-faq-answer"><p>No. Los datos se guardan en el servidor, no en tu computadora: podés seguir trabajando desde cualquier otro dispositivo con Internet.</p></div>
+      </details>
+      <details name="faq">
+        <summary>¿Cuánto cuesta?</summary>
+        <div class="pp-faq-answer"><p>Depende del tamaño del club y de los módulos que necesites. Escribinos y te armamos una propuesta a medida, con una demo de la plataforma.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="pp-section pp-soft">
+  <div class="pp-container pp-convert">
+    <div class="pp-convert-side">
+      <div class="pp-card" id="brochure">
+        <p class="pp-eyebrow">Material</p>
+        <h2>Llevate toda la información</h2>
+        <div class="pp-brochure-cover">
+          <p>Conocé en detalle las funcionalidades y los módulos de GECLUB (PDF).</p>
+          <a class="pp-btn pp-btn-primary" href="assets/descargas/brochure-geclub.pdf" download="brochure-geclub-plataforma-de-gestion-de-clubes.pdf"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg> Descargar brochure</a>
+          <img src="assets/img/geclub/geclub-brochure.webp" alt="Brochure de GECLUB, plataforma de gestión de clubes" width="405" height="573" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <div class="pp-card" id="demo">
+      <p class="pp-eyebrow">Demo</p>
+      <h2>Conocé GECLUB en tu club</h2>
+      <p>Completá tus datos y te contactamos para mostrarte la plataforma y armar una propuesta para tu institución.</p>
+      <form class="pp-form" action="#" novalidate data-product="GECLUB">
+        <div class="pp-row"><label for="f-nombre">Nombre y apellido<input id="f-nombre" name="nombre" required autocomplete="name" data-wa="Nombre"></label><label for="f-empresa">Club o institución<input id="f-empresa" name="empresa" autocomplete="organization" data-wa="Club"></label></div>
+        <div class="pp-row"><label for="f-email">Email<input id="f-email" name="email" type="email" required autocomplete="email" data-wa="Email"></label><label for="f-telefono">Teléfono / WhatsApp<input id="f-telefono" name="telefono" type="tel" autocomplete="tel" data-wa="Teléfono"></label></div>
+        <label for="f-msg">Contanos sobre tu club<textarea id="f-msg" name="mensaje" placeholder="Cantidad de socios, disciplinas, cómo llevan hoy las cuotas…" data-wa="Mensaje"></textarea></label>
+        <div class="pp-form-actions">
+          <button type="submit" class="pp-btn pp-btn-primary">Quiero una demo</button>
+          <p class="pp-form-status" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</div>
+<script src="assets/js/product.js" defer></script>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-cols">
+      <div class="footer-about">
+        <img src="assets/img/productos/geclub-logo-blanco.svg" alt="GECLUB" width="183" height="44" loading="lazy" style="height:44px;width:auto">
+        <p>GECLUB es la plataforma de GENEOS para la gestión de clubes: socios, cuotas y tesorería, actividades y la página web de cada institución.</p>
+      </div>
+      <nav aria-label="GECLUB">
+        <h2 class="footer-title">GECLUB</h2>
+        <ul class="footer-links">
+<li><a href="#que-es">Qué es</a></li><li><a href="#modulos">Módulos</a></li><li><a href="#web-del-club">Web del club</a></li><li><a href="#faq">Preguntas</a></li>          <li><a href="#demo">Pedí una demo</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="GENEOS">
+        <h2 class="footer-title">Un producto de GENEOS</h2>
+        <ul class="footer-links">
+          <li><a href="https://geneos.coop.ar/">GENEOS · Cooperativa de software libre</a></li>
+          <li><a href="https://gerp.ar/">GERP · Software de gestión</a></li><li><a href="https://geagro.ar/">GEAGRO · Software agropecuario</a></li>
+        </ul>
+      </nav>
+      <address class="footer-contact">
+        <h2 class="footer-title">Contacto</h2>
+        <a class="footer-item" href="https://wa.me/5492494521418" target="_blank" rel="noopener"><span class="footer-icon"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+</svg></span><span>+54 9 2494 521418</span></a>
+        <a class="footer-item" href="mailto:info@geneos.com.ar"><span class="footer-icon"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+</svg></span><span>info@geneos.com.ar</span></a>
+        <a class="footer-item" href="https://maps.app.goo.gl/SG3oBGYpz7ttdvbB8" target="_blank" rel="noopener"><span class="footer-icon"><svg class="icon bi" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10"/>
+  <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg></span><span>Alem 1015 - Tandil<br><small>Buenos Aires - Argentina</small></span></a>
+      </address>
+    </div>
+    <div class="container footer-bottom">
+      <a class="footer-geneos" href="https://geneos.coop.ar/"><img src="assets/img/marca/geneos-logo-blanco.svg" alt="GENEOS, cooperativa de software" width="160" height="51" loading="lazy"></a>
+      <p class="credit">© 2026 Cooperativa GENEOS Ltda. · Software libre hecho en Tandil, Argentina</p>
+    </div>
+  </footer>
+  <a class="wa-float" href="https://wa.me/5492494521418" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/><path d="M9.5 9.5c0 2.8 2.2 5 5 5l1-1.2-1.6-1-1 .7a3.6 3.6 0 0 1-1.9-1.9l.7-1-1-1.6z"/></svg></a>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

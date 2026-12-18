@@ -1,0 +1,78 @@
+/* =========================================================
+   GECLUB · «Nuestros clubes» (copia estática de la página pública de la plataforma)
+   Misma estructura que portal/templates/landing/index.html: hero, «Elegí tu club» y beneficios.
+   ========================================================= */
+.gc-pub { --c-ink: #1d1d1b; --c-muted: #5f5559; --c-line: #eadde3; --c-accent: #c2386e; --c-accent-hover: #8e2652; --c-soft: #fdf0f5; }
+.gc-wrap { width: min(100% - 32px, 1180px); margin-inline: auto; }
+.gc-ic { width: 1.1em; height: 1.1em; flex: none; }
+
+/* Hero con la ilustración del club */
+.gc-hero-clubes { position: relative; overflow: hidden; background: #fcf5f8; border-bottom: 1px solid #f3e6ec; }
+.gc-hero-clubes-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+.gc-hero-clubes-in { position: relative; padding-block: clamp(56px, 8vw, 110px); }
+.gc-hero-clubes h1 { margin: 0 0 18px; font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1.05; color: var(--c-ink); }
+.gc-hero-clubes p { margin: 0; max-width: 34ch; font-size: clamp(1.1rem, 1.6vw, 1.3rem); line-height: 1.55; color: #4a4246; }
+.gc-hero-clubes-in::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 26px; border-radius: 4px; background: var(--c-accent); }
+@media (max-width: 760px) {
+  .gc-hero-clubes { display: flex; flex-direction: column-reverse; }
+  .gc-hero-clubes-img img { position: static; display: block; height: 190px; object-position: 85% center; }
+  .gc-hero-clubes-in { padding-block: 40px 8px; }
+  .gc-hero-clubes p { max-width: none; }
+}
+
+/* Elegí tu club */
+.gc-clubes { padding-block: clamp(40px, 6vw, 72px); scroll-margin-top: 80px; }
+.gc-clubes-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+.gc-clubes-head h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.2rem); color: var(--c-ink); }
+.gc-vista { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--c-line); border-radius: 12px; background: #fff; }
+.gc-vista button { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px; border: 0; border-radius: 9px; background: none;
+  font: inherit; font-size: .98rem; color: var(--c-ink); cursor: pointer; }
+.gc-vista button[aria-pressed="true"] { background: var(--c-soft); color: var(--c-accent); }
+.gc-vista button:focus-visible { outline: 3px solid #e86f99; outline-offset: 1px; }
+
+.gc-clubes-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 24px; }
+.gc-club { position: relative; overflow: hidden; display: grid; gap: 16px; align-content: start; padding: 26px 24px 24px; background: #fff;
+  border: 1px solid var(--c-line); border-top: 4px solid var(--c-ink); border-radius: 18px; box-shadow: 0 10px 26px rgba(29, 29, 27, .06); }
+.gc-club::after { content: ""; position: absolute; right: -60px; bottom: -90px; width: 230px; height: 200px; border-radius: 50%;
+  background: linear-gradient(160deg, #f4f2f3, #e9e6e8); pointer-events: none; }
+.gc-club > * { position: relative; z-index: 1; }
+.gc-club-top { display: flex; align-items: center; gap: 18px; }
+.gc-club-logo { flex: none; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 16px; border: 2px solid #ddd8db; background: #f5f3f4;
+  font-weight: 700; font-size: 1.15rem; letter-spacing: .02em; color: var(--c-ink); }
+.gc-club-nombre { margin: 0 0 4px; font-size: 1.2rem; line-height: 1.25; color: var(--c-ink); }
+.gc-club-lugar { margin: 0; display: flex; align-items: center; gap: 6px; color: var(--c-muted); }
+.gc-club-desc { margin: 0; color: #3b3538; }
+.gc-club-disc { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.gc-chip { display: inline-flex; align-items: center; gap: 4px; padding: 4px 12px; border-radius: 999px; background: #f2f0f1; border: 1px solid #e4e0e2; font-size: .92rem; color: var(--c-ink); }
+.gc-disc { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px 4px 10px; border-radius: 999px; font-size: .92rem;
+  border-left: 3px solid var(--d); background: color-mix(in srgb, var(--d) 13%, #fff); color: color-mix(in srgb, var(--d) 72%, #000); }
+.gc-disc .gc-ic { width: .95em; height: .95em; }
+.gc-club-mas { font-size: .92rem; color: var(--c-muted); }
+.gc-club-btn { justify-self: start; display: inline-flex; align-items: center; gap: 10px; margin-top: 4px; padding: 10px 22px; border-radius: 999px;
+  background: var(--c-accent); color: #fff; font-weight: 600; cursor: default; }
+.gc-club-btn .icon { width: .9em; height: .9em; }
+
+/* Vista de lista */
+.gc-clubes-grid.is-lista { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.gc-clubes-grid.is-lista .gc-club { grid-template-columns: minmax(220px, 1.1fr) minmax(0, 1fr) minmax(0, 1.4fr) auto; align-items: center; padding: 16px 20px;
+  border-top-width: 1px; border-left: 4px solid var(--c-ink); }
+.gc-clubes-grid.is-lista .gc-club::after { display: none; }
+.gc-clubes-grid.is-lista .gc-club-logo { width: 48px; height: 48px; font-size: 1rem; border-radius: 12px; }
+.gc-clubes-grid.is-lista .gc-club-btn { margin: 0; }
+@media (max-width: 980px) {
+  .gc-clubes-grid.is-lista .gc-club { grid-template-columns: minmax(0, 1fr); align-items: start; }
+}
+
+/* Beneficios */
+.gc-beneficios { background: #fbf0f4; border-top: 1px solid #f1e1e8; }
+.gc-beneficios-in { list-style: none; margin-block: 0; padding-block: 34px clamp(80px, 9vw, 120px); padding-inline: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gc-beneficios-in li { display: flex; align-items: flex-start; gap: 18px; padding: 6px 26px; }
+.gc-beneficios-in li + li { border-left: 1px solid #ecc3d4; }
+.gc-beneficios-in .icon { width: 34px; height: 34px; color: var(--c-accent); flex: none; margin-top: 2px; }
+.gc-beneficios-in h3 { margin: 0 0 4px; font-size: 1.15rem; color: var(--c-ink); }
+.gc-beneficios-in p { margin: 0; color: var(--c-muted); }
+@media (max-width: 860px) {
+  .gc-beneficios-in { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .gc-beneficios-in li { padding: 0; }
+  .gc-beneficios-in li + li { border-left: 0; }
+}

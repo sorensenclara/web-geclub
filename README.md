@@ -9,6 +9,7 @@ o con un servidor local.
 
 ## Estructura
 
+- `clubes/index.html`: «Nuestros clubes» estática (hero con la ilustración de GECLUB, «Elegí tu club» en tarjetas o lista y beneficios). Usa además `assets/css/clubes.css` y `assets/js/clubes.js`.
 - `index.html`: la landing completa (hero, problema que resuelve, qué es, módulos, beneficios, web del club, tienda y biblioteca, para quién es, sobre GENEOS, preguntas frecuentes, brochure y formulario «Pedí una demo»).
 - `assets/css/`: `styles.css` (base visual de GENEOS), `product.css` (componentes de producto), `site.css` (header y footer propios) y `geclub.css` (tema rosa/negro de GECLUB, hero y secciones propias).
 - `assets/js/`: `main.js` (menú móvil), `product.js` (formulario de demo por WhatsApp y preguntas frecuentes) y `site.js` (cierra el menú móvil al elegir una opción).
@@ -26,7 +27,7 @@ Esta primera versión se armó a partir del sitio de GEMEDICAL, con el mismo HTM
 
 - **Precios:** el brochure no los trae, así que no hay sección de planes. La pregunta «¿Cuánto cuesta?» invita a pedir una propuesta. Si se definen planes, copiar la sección `#planes` de GEMEDICAL.
 - **Prueba gratis:** no se ofrece en la página. Si se decide ofrecerla, cambiar los botones «Pedí una demo».
-- **Dirección de la plataforma:** «Nuestros clubes» e «Ingresar» apuntan por ahora a la instalación local (`http://127.0.0.1:8001/clubes/` y `/ingresar/`). Cuando GECLUB esté en producción, cambiar esa dirección en el `index.html` (menú del header y del footer).
+- **«Nuestros clubes» e «Ingresar»:** por ahora llevan a `clubes/`, una copia estática de la página pública de GECLUB (`portal/templates/landing/index.html`) con los dos clubes demo; los botones «Ver club» no llevan a ningún lado. Cuando GECLUB pase a producción, apuntar «Nuestros clubes» a `/clubes/` e «Ingresar» a `/ingresar/` de la plataforma Django (menú del header y del footer de las dos páginas) y borrar la carpeta `clubes/`.
 - **Dominio:** ver «Dominio pendiente».
 
 ## Ver localmente

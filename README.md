@@ -28,6 +28,7 @@ Esta primera versión se armó a partir del sitio de GEMEDICAL, con el mismo HTM
 - **Precios:** el brochure no los trae, así que no hay sección de planes. La pregunta «¿Cuánto cuesta?» invita a pedir una propuesta. Si se definen planes, copiar la sección `#planes` de GEMEDICAL.
 - **Prueba gratis:** no se ofrece en la página. Si se decide ofrecerla, cambiar los botones «Pedí una demo».
 - **«Nuestros clubes» e «Ingresar»:** por ahora llevan a `clubes/`, una copia estática de la página pública de GECLUB (`portal/templates/landing/index.html`) con los dos clubes demo; los botones «Ver club» no llevan a ningún lado. Cuando GECLUB pase a producción, apuntar «Nuestros clubes» a `/clubes/` e «Ingresar» a `/ingresar/` de la plataforma Django (menú del header y del footer de las dos páginas) y borrar la carpeta `clubes/`.
+- **SEO de «Nuestros clubes»:** `clubes/` tiene `noindex` y no está en el `sitemap.xml`, porque muestra clubes demo y la va a reemplazar la página de la plataforma.
 - **Dominio:** ver «Dominio pendiente».
 
 ## Ver localmente
@@ -54,4 +55,4 @@ y abrir http://localhost:8000/
 
 ## Dominio pendiente
 
-Al definir el dominio de GECLUB: cambiar en `index.html` el `<link rel="canonical">`, el `og:url`, las imágenes `og:image`/`twitter:image` y las URL del JSON-LD, y actualizar `robots.txt` y `sitemap.xml`.
+Al definir el dominio de GECLUB: cambiar en `index.html` el `<link rel="canonical">`, el `og:url`, las imágenes `og:image`/`twitter:image` y las URL del JSON-LD, y actualizar `robots.txt` y `sitemap.xml`. En `404.html` las rutas empiezan con `/web-geclub/` (la carpeta de GitHub Pages): con dominio propio, sacar ese `/web-geclub`.
